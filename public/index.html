@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Family Visa Checklist - Istiqdam Riyadh</title>
+    <style>
+      /* RESET & BASE */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial,
+          sans-serif;
+        line-height: 1.6;
+        color: #2c3e50;
+        background: #f5f7fa;
+        padding: 20px;
+      }
+
+      /* CONTAINER */
+      .container {
+        max-width: 800px;
+        margin: 0 auto;
+        background: white;
+        padding: 40px;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      /* HEADER SECTION */
+      .header {
+        text-align: center;
+        margin-bottom: 40px;
+        padding-bottom: 20px;
+        border-bottom: 3px solid #0f6c3e;
+      }
+
+      .header h1 {
+        color: #0f6c3e;
+        font-size: 28px;
+        margin-bottom: 8px;
+      }
+
+      .header .subtitle {
+        color: #666;
+        font-size: 16px;
+        font-weight: 500;
+      }
+
+      /* INTRODUCTION */
+      .intro {
+        background: #f8f9fa;
+        padding: 20px;
+        border-left: 4px solid #0f6c3e;
+        margin-bottom: 30px;
+        border-radius: 4px;
+      }
+
+      .intro p {
+        margin: 0;
+        color: #555;
+      }
+
+      /* CHECKLIST ITEMS */
+      .checklist {
+        margin-bottom: 30px;
+      }
+
+      .checklist-item {
+        margin-bottom: 24px;
+        padding: 16px;
+        border: 1px solid #e0e0e0;
+        border-radius: 6px;
+        transition: background-color 0.2s;
+      }
+
+      .checklist-item:hover {
+        background-color: #fafafa;
+      }
+
+      /* Checkbox styling */
+      .checklist-item input[type="checkbox"] {
+        width: 20px;
+        height: 20px;
+        margin-right: 12px;
+        cursor: pointer;
+        vertical-align: middle;
+      }
+
+      .item-header {
+        display: flex;
+        align-items: flex-start;
+        margin-bottom: 8px;
+      }
+
+      .item-title {
+        font-weight: 600;
+        font-size: 16px;
+        color: #2c3e50;
+        flex: 1;
+      }
+
+      .item-description {
+        margin-left: 32px;
+        color: #666;
+        font-size: 14px;
+      }
+
+      /* Translation warning badge */
+      .translation-required {
+        display: inline-block;
+        background: #fff3cd;
+        color: #856404;
+        padding: 4px 10px;
+        border-radius: 4px;
+        font-size: 13px;
+        font-weight: 500;
+        margin-left: 8px;
+        border: 1px solid #ffc107;
+      }
+
+      /* IMPORTANT WARNING BOX */
+      .warning-box {
+        background: #fff3cd;
+        border: 2px solid #ffc107;
+        border-radius: 6px;
+        padding: 20px;
+        margin: 30px 0;
+      }
+
+      .warning-box .warning-icon {
+        font-size: 24px;
+        margin-right: 8px;
+      }
+
+      .warning-box p {
+        margin: 0;
+        color: #856404;
+        font-weight: 600;
+        font-size: 15px;
+      }
+
+      /* DOWNLOAD BUTTON */
+      .download-section {
+        text-align: center;
+        margin: 30px 0;
+      }
+
+      .download-btn {
+        background: #0f6c3e;
+        color: white;
+        border: none;
+        padding: 14px 32px;
+        font-size: 16px;
+        font-weight: 600;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: background-color 0.2s;
+      }
+
+      .download-btn:hover {
+        background: #0d5c34;
+      }
+
+      /* FOOTER */
+      .footer {
+        margin-top: 40px;
+        padding-top: 20px;
+        border-top: 1px solid #e0e0e0;
+        text-align: center;
+        color: #888;
+        font-size: 13px;
+      }
+
+      .footer p {
+        margin: 5px 0;
+      }
+
+      /* MOBILE RESPONSIVENESS */
+      @media (max-width: 600px) {
+        .container {
+          padding: 24px;
+        }
+
+        .header h1 {
+          font-size: 24px;
+        }
+
+        .item-title {
+          font-size: 15px;
+        }
+
+        .item-description {
+          margin-left: 0;
+          margin-top: 8px;
+        }
+      }
+
+      /* PRINT STYLES */
+      @media print {
+        body {
+          background: white;
+          padding: 0;
+        }
+
+        .container {
+          box-shadow: none;
+          padding: 20px;
+        }
+
+        .download-section {
+          display: none;
+        }
+
+        .checklist-item {
+          page-break-inside: avoid;
+        }
+
+        .precheck-section {
+          display: none;
+        }
+      }
+
+      /* ================================================ */
+      /* DOCUMENT PRE-CHECK SERVICE SECTION */
+      /* ================================================ */
+
+      .precheck-section {
+        margin: 50px 0;
+        padding: 30px;
+        background: #f8f9fa;
+        border: 2px solid #0f6c3e;
+        border-radius: 8px;
+      }
+
+      .precheck-header {
+        text-align: center;
+        margin-bottom: 25px;
+      }
+
+      .precheck-header h2 {
+        color: #0f6c3e;
+        font-size: 24px;
+        font-weight: 600;
+      }
+
+      /* Explanation Section */
+      .precheck-explanation {
+        background: white;
+        padding: 20px;
+        border-left: 4px solid #dc3545;
+        border-radius: 4px;
+        margin-bottom: 20px;
+      }
+
+      .precheck-explanation p {
+        margin: 10px 0;
+        color: #555;
+      }
+
+      .precheck-explanation ul {
+        margin: 10px 0 10px 20px;
+        color: #666;
+      }
+
+      .precheck-explanation li {
+        margin: 6px 0;
+        font-size: 14px;
+      }
+
+      .highlight-text {
+        font-weight: 600;
+        color: #0f6c3e;
+        margin-top: 15px !important;
+      }
+
+      /* Benefits Section */
+      .precheck-benefits {
+        background: white;
+        padding: 20px;
+        border-radius: 4px;
+        margin-bottom: 20px;
+      }
+
+      .precheck-benefits h3 {
+        color: #2c3e50;
+        font-size: 18px;
+        margin-bottom: 12px;
+      }
+
+      .precheck-benefits ul {
+        margin: 10px 0 0 20px;
+        color: #666;
+      }
+
+      .precheck-benefits li {
+        margin: 8px 0;
+        font-size: 14px;
+      }
+
+      /* Limitations Section */
+      .precheck-limitations {
+        background: white;
+        padding: 20px;
+        border-left: 4px solid #ffc107;
+        border-radius: 4px;
+        margin-bottom: 20px;
+      }
+
+      .precheck-limitations h3 {
+        color: #2c3e50;
+        font-size: 18px;
+        margin-bottom: 12px;
+      }
+
+      .precheck-limitations ul {
+        margin: 10px 0 0 20px;
+        color: #666;
+      }
+
+      .precheck-limitations li {
+        margin: 8px 0;
+        font-size: 14px;
+      }
+
+      /* Pricing Section */
+      .precheck-pricing {
+        text-align: center;
+        margin: 25px 0;
+      }
+
+      .price-box {
+        display: inline-block;
+        background: white;
+        border: 2px solid #0f6c3e;
+        border-radius: 8px;
+        padding: 20px 40px;
+        margin-bottom: 10px;
+      }
+
+      .price-amount {
+        font-size: 32px;
+        font-weight: 700;
+        color: #0f6c3e;
+      }
+
+      .price-label {
+        font-size: 14px;
+        color: #666;
+        margin-top: 5px;
+      }
+
+      .refund-note {
+        font-size: 13px;
+        color: #888;
+        margin-top: 10px;
+      }
+
+      /* Form Styles */
+      .precheck-form {
+        background: white;
+        padding: 25px;
+        border-radius: 6px;
+        margin: 20px 0;
+      }
+
+      .form-group {
+        margin-bottom: 20px;
+      }
+
+      .form-group label {
+        display: block;
+        font-weight: 600;
+        color: #2c3e50;
+        margin-bottom: 8px;
+        font-size: 15px;
+      }
+
+      .required {
+        color: #dc3545;
+      }
+
+      .form-group input[type="text"],
+      .form-group input[type="email"] {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        font-size: 15px;
+        font-family: inherit;
+      }
+
+      .form-group input[type="file"] {
+        width: 100%;
+        padding: 10px;
+        border: 2px dashed #0f6c3e;
+        border-radius: 4px;
+        background: #f8f9fa;
+        cursor: pointer;
+      }
+
+      .file-note {
+        font-size: 13px;
+        color: #666;
+        margin-top: 8px;
+        line-height: 1.5;
+      }
+
+      /* Privacy Note */
+      .privacy-note {
+        background: #e7f3ff;
+        border-left: 4px solid #0066cc;
+        padding: 12px;
+        border-radius: 4px;
+        margin: 20px 0;
+      }
+
+      .privacy-note p {
+        margin: 0;
+        font-size: 14px;
+        color: #555;
+      }
+
+      /* Submit Button */
+      .precheck-submit-btn {
+        width: 100%;
+        background: #0f6c3e;
+        color: white;
+        border: none;
+        padding: 16px 32px;
+        font-size: 16px;
+        font-weight: 600;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: background-color 0.2s;
+      }
+
+      .precheck-submit-btn:hover {
+        background: #0d5c34;
+      }
+
+      /* Disclaimer */
+      .precheck-disclaimer {
+        background: #fff3cd;
+        border: 1px solid #ffc107;
+        padding: 15px;
+        border-radius: 4px;
+        margin-top: 20px;
+      }
+
+      .precheck-disclaimer p {
+        margin: 0;
+        font-size: 13px;
+        color: #856404;
+        line-height: 1.6;
+      }
+
+      /* Mobile Responsiveness for Pre-Check Section */
+      @media (max-width: 600px) {
+        .precheck-section {
+          padding: 20px;
+        }
+
+        .precheck-header h2 {
+          font-size: 20px;
+        }
+
+        .price-box {
+          padding: 15px 30px;
+        }
+
+        .price-amount {
+          font-size: 28px;
+        }
+
+        .precheck-form {
+          padding: 20px;
+        }
+      }
+    </style>
+    <!-- PostHog Analytics -->
+    <script>
+      !(function (t, e) {
+        var o, n, p, r;
+        e.__SV ||
+          ((window.posthog = e),
+          (e._i = []),
+          (e.init = function (i, s, a) {
+            function g(t, e) {
+              var o = e.split(".");
+              2 == o.length && ((t = t[o[0]]), (e = o[1])),
+                (t[e] = function () {
+                  t.push([e].concat(Array.prototype.slice.call(arguments, 0)));
+                });
+            }
+            ((p = t.createElement("script")).type = "text/javascript"),
+              (p.async = !0),
+              (p.src = s.api_host + "/static/array.js"),
+              (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(
+                p,
+                r
+              );
+            var u = e;
+            for (
+              void 0 !== a ? (u = e[a] = []) : (a = "posthog"),
+                u.people = u.people || [],
+                u.toString = function (t) {
+                  var e = "posthog";
+                  return (
+                    "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e
+                  );
+                },
+                u.people.toString = function () {
+                  return u.toString(1) + ".people (stub)";
+                },
+                o =
+                  "capture identify alias people.set people.set_once people.unset people.increment people.append people.remove people.group group_identify reset debug".split(
+                    " "
+                  ),
+                n = 0;
+              n < o.length;
+              n++
+            )
+              g(u, o[n]);
+            e._i.push([i, s, a]);
+          }),
+          (e.__SV = 1));
+      })(document, window.posthog || []);
+
+      posthog.init("phc_2r0jrKbq7fshjowO1RhCu7hFoCnu480JBF978cPYdGd", {
+        api_host: "https://app.posthog.com",
+        autocapture: false,
+        capture_pageview: true,
+      });
+    </script>
+  </head>
+  <body>
+    <!-- MAIN CONTAINER -->
+    <div class="container">
+      <!-- HEADER SECTION -->
+      <div class="header">
+        <h1>Family Visa Application</h1>
+        <div class="subtitle">Istiqdam Office - Riyadh</div>
+      </div>
+
+      <!-- INTRODUCTION -->
+      <div class="intro">
+        <p><strong>Required Documents Checklist</strong></p>
+        <p>Please prepare the following documents in this exact order:</p>
+      </div>
+
+      <!-- CHECKLIST OF DOCUMENTS -->
+      <div class="checklist">
+        <!-- Item 1 -->
+        <div class="checklist-item">
+          <div class="item-header">
+            <input type="checkbox" id="item1" aria-label="Application form" />
+            <label for="item1" class="item-title">
+              1. Application form stamped and signed by the sponsor
+            </label>
+          </div>
+          <div class="item-description">
+            Complete the official application form, have it stamped, and sign
+            it.
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="checklist-item">
+          <div class="item-header">
+            <input
+              type="checkbox"
+              id="item2"
+              aria-label="Sponsor's approval letter"
+            />
+            <label for="item2" class="item-title">
+              2. Sponsor's approval letter certified by the Chamber of Commerce
+            </label>
+          </div>
+          <div class="item-description">
+            Obtain an approval letter from your sponsor and get it certified by
+            the Chamber of Commerce.
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="checklist-item">
+          <div class="item-header">
+            <input type="checkbox" id="item3" aria-label="Copy of Iqama" />
+            <label for="item3" class="item-title">
+              3. Copy of the resident's ID (Iqama)
+            </label>
+          </div>
+          <div class="item-description">
+            Provide a clear photocopy of your valid Iqama.
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="checklist-item">
+          <div class="item-header">
+            <input type="checkbox" id="item4" aria-label="Copy of passport" />
+            <label for="item4" class="item-title"> 4. Copy of passport </label>
+          </div>
+          <div class="item-description">
+            Provide a clear photocopy of your passport (main pages).
+          </div>
+        </div>
+
+        <!-- Item 5 (Translation Required) -->
+        <div class="checklist-item">
+          <div class="item-header">
+            <input
+              type="checkbox"
+              id="item5"
+              aria-label="Academic qualification"
+            />
+            <label for="item5" class="item-title">
+              5. Copy of academic qualification certified by the Saudi embassy
+              <span class="translation-required"
+                >⚠️ Arabic translation required</span
+              >
+            </label>
+          </div>
+          <div class="item-description">
+            Your degree/certificate must be certified by the Saudi embassy in
+            your home country and translated into Arabic.
+          </div>
+        </div>
+
+        <!-- Item 6 (Translation Required) -->
+        <div class="checklist-item">
+          <div class="item-header">
+            <input type="checkbox" id="item6" aria-label="Marriage contract" />
+            <label for="item6" class="item-title">
+              6. Copy of marriage contract
+              <span class="translation-required"
+                >⚠️ Arabic translation required</span
+              >
+            </label>
+          </div>
+          <div class="item-description">
+            Provide your marriage certificate translated into Arabic by an
+            authorized translator.
+          </div>
+        </div>
+
+        <!-- Item 7 (Translation Required) -->
+        <div class="checklist-item">
+          <div class="item-header">
+            <input type="checkbox" id="item7" aria-label="Birth certificates" />
+            <label for="item7" class="item-title">
+              7. Copy of children's birth certificates
+              <span class="translation-required"
+                >⚠️ Arabic translation required</span
+              >
+            </label>
+          </div>
+          <div class="item-description">
+            Provide birth certificates for all children, translated into Arabic
+            by an authorized translator.
+          </div>
+        </div>
+
+        <!-- Item 8 -->
+        <div class="checklist-item">
+          <div class="item-header">
+            <input type="checkbox" id="item8" aria-label="Family passports" />
+            <label for="item8" class="item-title">
+              8. Copy of family passports
+            </label>
+          </div>
+          <div class="item-description">
+            Provide clear photocopies of passports for all family members.
+          </div>
+        </div>
+
+        <!-- Item 9 -->
+        <div class="checklist-item">
+          <div class="item-header">
+            <input type="checkbox" id="item9" aria-label="Additional papers" />
+            <label for="item9" class="item-title">
+              9. Additional papers and requirements
+            </label>
+          </div>
+          <div class="item-description">
+            Please check with Istiqdam office for any additional documents
+            specific to your case.
+          </div>
+        </div>
+      </div>
+
+      <!-- IMPORTANT WARNING -->
+      <div class="warning-box">
+        <p>
+          <span class="warning-icon">⚠️</span>
+          <strong>IMPORTANT:</strong> Please pay the family visa fee through the
+          bank before handing over the papers.
+        </p>
+      </div>
+
+      <!-- ============================================ -->
+      <!-- DOCUMENT PRE-CHECK SERVICE SECTION (PAID) -->
+      <!-- ============================================ -->
+
+      <div class="precheck-section">
+        <!-- Section Header -->
+        <div class="precheck-header">
+          <h2>📄 Document Pre-Check (Optional, Paid)</h2>
+        </div>
+
+        <!-- Why This Matters - Explanation -->
+        <div class="precheck-explanation">
+          <p><strong>Common reasons for Istiqdam rejections:</strong></p>
+          <ul>
+            <li>Missing Arabic translations on certificates</li>
+            <li>
+              Missing professional certificates (e.g., Saudi Council of
+              Engineers for engineers)
+            </li>
+            <li>Incorrect certification or attestation by Saudi embassy</li>
+            <li>File format or naming issues</li>
+            <li>Incomplete or unclear photocopies</li>
+          </ul>
+          <p class="highlight-text">
+            This service helps identify common issues before you visit the
+            office.
+          </p>
+        </div>
+
+        <!-- What You Get -->
+        <div class="precheck-benefits">
+          <h3>What you receive:</h3>
+          <ul>
+            <li>Review of your uploaded documents</li>
+            <li>Clear list of issues found (if any)</li>
+            <li>
+              Specific instructions on what needs to be fixed before submission
+            </li>
+            <li>Response delivered within 24 hours via WhatsApp or Email</li>
+          </ul>
+        </div>
+
+        <!-- What This Is NOT -->
+        <div class="precheck-limitations">
+          <h3>Important clarifications:</h3>
+          <ul>
+            <li><strong>No guarantee</strong> of visa approval</li>
+            <li><strong>Not official</strong> government verification</li>
+            <li>
+              Based on common Istiqdam requirements and practical experience
+            </li>
+          </ul>
+        </div>
+
+        <!-- Pricing -->
+        <div class="precheck-pricing">
+          <div class="price-box">
+            <div class="price-amount">79 SAR</div>
+            <div class="price-label">per application</div>
+          </div>
+          <p class="refund-note">
+            Refund available only for technical errors, not rejection outcomes.
+          </p>
+        </div>
+
+        <!-- Upload Form -->
+        <div class="precheck-form">
+          <form
+            id="documentPreCheckForm"
+            action="#"
+            method="post"
+            enctype="multipart/form-data"
+          >
+            <!-- Full Name -->
+            <div class="form-group">
+              <label for="fullName"
+                >Full Name <span class="required">*</span></label
+              >
+              <input
+                type="text"
+                id="fullName"
+                name="fullName"
+                required
+                placeholder="Enter your full name"
+              />
+            </div>
+
+            <!-- Profession -->
+            <div class="form-group">
+              <label for="profession"
+                >Profession / Job Title <span class="required">*</span></label
+              >
+              <input
+                type="text"
+                id="profession"
+                name="profession"
+                required
+                placeholder="e.g., Software Engineer, Teacher"
+              />
+            </div>
+
+            <!-- Contact Method -->
+            <div class="form-group">
+              <label for="contact"
+                >WhatsApp Number or Email <span class="required">*</span></label
+              >
+              <input
+                type="text"
+                id="contact"
+                name="contact"
+                required
+                placeholder="+966 XX XXX XXXX or email@example.com"
+              />
+            </div>
+
+            <!-- Privacy Note -->
+            <div class="privacy-note">
+              <p>
+                After clicking, WhatsApp will open so you can send the documents
+                there.
+              </p>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="precheck-submit-btn">
+              Get Pre-Check service
+            </button>
+
+            <p
+              style="
+                margin-top: 12px;
+                font-size: 14px;
+                color: #555;
+                text-align: center;
+              "
+            >
+              If WhatsApp does not open,
+              <a
+                href="https://wa.me/966563091898"
+                target="_blank"
+                onclick="posthog && posthog.capture('whatsapp_manual_click')"
+              >
+                click here to message us manually </a
+              >.
+            </p>
+          </form>
+        </div>
+
+        <!-- Legal Disclaimer -->
+        <div class="precheck-disclaimer">
+          <p>
+            <strong>Disclaimer:</strong> This review helps identify common
+            document issues based on experience. Final approval decisions are
+            made solely by Saudi authorities.
+          </p>
+        </div>
+      </div>
+
+      <!-- End of Document Pre-Check Section -->
+
+      <!-- DOWNLOAD BUTTON (Optional) -->
+      <div class="download-section">
+        <button
+          class="download-btn"
+          onclick="posthog.capture('print_checklist_click'); window.print();"
+        >
+          📄 Download/Print Checklist
+        </button>
+      </div>
+
+      <!-- FOOTER DISCLAIMER -->
+      <div class="footer">
+        <p>
+          This checklist is based on official requirements from the Istiqdam
+          office in Riyadh.
+        </p>
+        <p>
+          Always verify current requirements with the office before submission.
+        </p>
+        <p>Last updated: December 2025</p>
+      </div>
+    </div>
+
+    <!-- SIMPLE JAVASCRIPT FOR CHECKBOX PERSISTENCE (Optional) -->
+    <script>
+      // Save checkbox states to localStorage
+      const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+
+      // Load saved states on page load
+      checkboxes.forEach((checkbox) => {
+        const savedState = localStorage.getItem(checkbox.id);
+        if (savedState === "true") {
+          checkbox.checked = true;
+        }
+
+        // Save state when changed
+        checkbox.addEventListener("change", function () {
+          localStorage.setItem(this.id, this.checked);
+        });
+      });
+
+      // Optional: Add a reset button functionality
+      function resetChecklist() {
+        checkboxes.forEach((checkbox) => {
+          checkbox.checked = false;
+          localStorage.removeItem(checkbox.id);
+        });
+      }
+
+      // Form submission handler - Redirect to WhatsApp
+      document
+        .getElementById("documentPreCheckForm")
+        ?.addEventListener("submit", function (e) {
+          e.preventDefault();
+          if (window.posthog) {
+            posthog.capture("precheck_submit_attempt");
+          }
+
+          // Get form values
+          const fullName = document.getElementById("fullName").value;
+          const profession = document.getElementById("profession").value;
+          const contact = document.getElementById("contact").value;
+
+          // Create WhatsApp message
+          const message = `Hello, I would like to use the Document Pre-Check service for my family visa application.
+
+*Name:* ${fullName}
+*Profession:* ${profession}
+*Contact:* ${contact}
+
+I have prepared my documents and would like to proceed with the 79 SAR pre-check service.`;
+
+          // Encode message for URL
+          const encodedMessage = encodeURIComponent(message);
+
+          // WhatsApp URL (works on both mobile and desktop)
+          const whatsappURL = `https://wa.me/966563091898?text=${encodedMessage}`;
+
+          // Redirect to WhatsApp
+          if (window.posthog) {
+            posthog.capture("precheck_whatsapp_open", {
+              profession: profession,
+              has_contact: !!contact,
+            });
+          }
+
+          window.open(whatsappURL, "_blank");
+        });
+    </script>
+  </body>
+</html>
